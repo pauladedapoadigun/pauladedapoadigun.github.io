@@ -1,19 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 305" role="img" aria-labelledby="title desc">
-<title id="title">Paul Adigun</title><desc id="desc">Navy, silver and gold PA monogram with the Paul Adigun wordmark and digital services descriptor, based on the supplied logo artwork.</desc>
-<defs>
- <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#061a45"/><stop offset=".52" stop-color="#020817"/><stop offset="1" stop-color="#061b4b"/></linearGradient>
- <linearGradient id="silver" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9c2d0"/></linearGradient>
- <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#ffe79a"/><stop offset=".5" stop-color="#f6c54e"/><stop offset="1" stop-color="#bd811c"/></linearGradient>
- <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1200" height="305" rx="8" fill="url(#navy)"/>
-<path d="M0 0H170L0 145Z M1200 305H1035L1200 175Z" fill="#0b3c9a" opacity=".38"/>
-<g transform="translate(38 22)">
- <path d="M12 226V25h174c68 0 104 35 104 89s-36 89-104 89H80v23z M80 145h95c29 0 44-11 44-31s-15-31-44-31H80z" fill="url(#silver)"/>
- <path d="M245 226L350 25h62l111 201h-75l-21-43H335l-21 43z M360 128h43l-22-44z" fill="url(#gold)"/>
- <path d="M0 248C180 265 306 143 490 65C584 25 670 10 760 18" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round" filter="url(#glow)"/>
-</g>
-<text x="610" y="126" fill="url(#silver)" font-family="Arial,sans-serif" font-size="93" font-weight="800" letter-spacing="2">PAUL</text>
-<text x="610" y="211" fill="url(#gold)" font-family="Arial,sans-serif" font-size="93" font-weight="800" letter-spacing="2">ADIGUN</text>
-<text x="615" y="260" fill="#f5f6fb" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="8">WEB DESIGN  •  CRO  •  DIGITAL SOLUTIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+<title id="title">Paul Adigun brand mark</title>
+<desc id="desc">A minimal abstract gold motion mark made from three rising geometric strokes.</desc>
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#b77b18"/><stop offset=".52" stop-color="#e8b83f"/><stop offset="1" stop-color="#ffe69a"/></linearGradient></defs>
+<path d="M17 119 48 34h23L40 119H17Z" fill="url(#g)"/>
+<path d="M55 119 86 34h23l-31 85H55Z" fill="url(#g)"/>
+<path d="M93 119 124 34h23l-31 85H93Z" fill="url(#g)"/>
+<path d="M18 132h126" fill="none" stroke="#142238" stroke-width="7" stroke-linecap="round"/>
 </svg>
