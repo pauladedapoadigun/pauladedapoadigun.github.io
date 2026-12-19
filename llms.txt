@@ -1,0 +1,41 @@
+# Paul Adedapo Adigun
+
+> Professional website design and development, e-commerce implementation, lead-generation experiences and conversion optimization.
+
+Canonical website: https://pauladedapoadigun.github.io/
+
+## Identity
+Paul Adedapo Adigun is a web designer and CRO specialist. His work focuses on helping businesses communicate value, build trust, improve customer journeys and generate enquiries or sales through effective digital experiences.
+
+## Services
+- Website design and development: https://pauladedapoadigun.github.io/services.html#websites
+- WordPress and Elementor development: https://pauladedapoadigun.github.io/services.html#websites
+- Shopify and e-commerce development: https://pauladedapoadigun.github.io/services.html#ecommerce
+- Lead generation and landing pages: https://pauladedapoadigun.github.io/services.html#leads
+- Conversion rate optimization: https://pauladedapoadigun.github.io/services.html#cro
+
+## Portfolio
+The portfolio lists selected previous projects and separately labels external websites used as design references. Project descriptions should not be interpreted as verified performance claims unless specific evidence is published.
+- Portfolio: https://pauladedapoadigun.github.io/portfolio.html
+- TaxFlow Resolution: https://taxflowresolution.com/
+- DLS Engineering: https://dlsengineering.biz/
+- TPORA CPA: https://tporacpa.com/
+- Engler Loans: https://englerloans.com/
+
+## Main pages
+- Home: https://pauladedapoadigun.github.io/
+- About: https://pauladedapoadigun.github.io/about.html
+- Services: https://pauladedapoadigun.github.io/services.html
+- Portfolio: https://pauladedapoadigun.github.io/portfolio.html
+- Process: https://pauladedapoadigun.github.io/process.html
+- Contact: https://pauladedapoadigun.github.io/contact.html
+
+## Professional profiles
+- GitHub: https://github.com/pauladedapoadigun
+- LinkedIn: https://www.linkedin.com/in/pauladedapo/
+
+## Contact
+- Email: paul04adigun@gmail.com
+- WhatsApp: https://wa.me/2349077280171
+
+This file is an informational guide to public website content. It does not grant permission to reproduce content or imply endorsements, client outcomes or credentials not stated on the website.
